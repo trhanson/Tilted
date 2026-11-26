@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261125-203829-blng",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-26T01:38:29.000Z",
+      "dateEnd": "2026-11-26T02:44:58.763Z",
+      "dateLabel": "11/25/2026, 8:38:29 PM - 11/25/2026, 9:44:58 PM",
+      "url": "https://trhanson.github.io/Tilted/?report=20261125-203829-blng",
+      "publishedBy": "trhanson",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 61
+      }
+    },
+    {
       "id": "20261118-193353-vwfb",
       "title": "Tilted Illusion",
       "commanders": [

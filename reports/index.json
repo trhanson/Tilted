@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261128-210036-4u0e",
+      "title": "Dub Grumble",
+      "commanders": [
+        "Dub Grumble"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-11-29T02:00:36.000Z",
+      "dateEnd": "2026-11-29T02:55:24.134Z",
+      "dateLabel": "11/28/2026, 9:00:36 PM - 11/28/2026, 9:55:24 PM",
+      "url": "https://trhanson.github.io/Tilted/?report=20261128-210036-4u0e",
+      "publishedBy": "trhanson",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 9,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261125-203829-blng",
       "title": "Tilted Illusion",
       "commanders": [

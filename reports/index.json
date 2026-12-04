@@ -5,9 +5,41 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.27.0"
   },
   "entries": [
+    {
+      "id": "20261202-195840-8ac3",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-03T00:58:40.000Z",
+      "dateEnd": "2026-12-03T01:41:13.050Z",
+      "dateLabel": "12/2/2026, 7:58:40 PM - 12/2/2026, 8:41:13 PM",
+      "url": "https://trhanson.github.io/Tilted/?report=20261202-195840-8ac3",
+      "publishedBy": "trhanson",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 27
+      }
+    },
     {
       "id": "20261128-210036-4u0e",
       "title": "Dub Grumble",

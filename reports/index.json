@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261211-211901-igjb",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-12T02:19:01.000Z",
+      "dateEnd": "2026-12-12T03:21:39.747Z",
+      "dateLabel": "12/11/2026, 9:19:01 PM - 12/11/2026, 10:21:39 PM",
+      "url": "https://trhanson.github.io/Tilted/?report=20261211-211901-igjb",
+      "publishedBy": "trhanson",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 16,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 48,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261202-195840-8ac3",
       "title": "Unknown Commander",
       "commanders": [],

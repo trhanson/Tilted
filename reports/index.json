@@ -9,6 +9,33 @@
   },
   "entries": [
     {
+      "id": "20261216-210251-xfrk",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-17T02:02:51.000Z",
+      "dateEnd": "2026-12-17T03:33:56.113Z",
+      "dateLabel": "12/16/2026, 9:02:51 PM - 12/16/2026, 10:33:56 PM",
+      "url": "https://trhanson.github.io/Tilted/?report=20261216-210251-xfrk",
+      "publishedBy": "trhanson",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 23,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261216-210251-0gph",
       "title": "Unknown Commander",
       "commanders": [],
